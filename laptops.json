@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "merk": "Asus",
+    "seri": "Vivobook 14",
+    "harga": 8000000,
+    "ram": 8,
+    "ssd": 512,
+    "gpu": "Intel Iris Xe",
+    "baterai": 10,
+    "bobot": 1.5
+  },
+  {
+    "id": 2,
+    "merk": "Acer",
+    "seri": "Aspire 5",
+    "harga": 9000000,
+    "ram": 16,
+    "ssd": 512,
+    "gpu": "NVIDIA MX350",
+    "baterai": 9,
+    "bobot": 1.7
+  }
+]
